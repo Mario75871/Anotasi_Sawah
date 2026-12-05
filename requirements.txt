@@ -1,0 +1,11 @@
+streamlit
+streamlit-folium
+folium
+geopandas
+shapely
+rasterio
+numpy
+pandas
+matplotlib
+Pillow
+scikit-learn

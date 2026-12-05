@@ -1,0 +1,6 @@
+kelas_id,kelas,jumlah_poligon,target_min,luas_ha,n_piksel_10m,jumlah_kecamatan,jumlah_blok_cv,status
+1,Sawah (semua fase),0,40,0.0,0,0,0,KURANG
+2,Hutan / Kebun Tahunan,0,25,0.0,0,0,0,KURANG
+3,Permukiman / Terbangun,0,25,0.0,0,0,0,KURANG
+4,Badan Air,0,10,0.0,0,0,0,KURANG
+5,Tanah Terbuka / Lainnya,0,15,0.0,0,0,0,KURANG
